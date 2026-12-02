@@ -1,4 +1,9 @@
-
+---
+title: Advent of code Day 1
+draft: false
+tags:
+  - Advent_of_code
+---
 First day setting out how Advent of code is going to work.
 Ive chosen to work in python for this. 
 
