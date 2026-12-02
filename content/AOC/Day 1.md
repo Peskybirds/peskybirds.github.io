@@ -1,9 +1,10 @@
 ---
-title: Advent of code Day 1
+title: AOC  Day 1
 draft: false
 tags:
-  - Advent_of_code
+  - Advent_Of_Code
 ---
+
 First day setting out how Advent of code is going to work.
 Ive chosen to work in python for this. 
 
