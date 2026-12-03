@@ -3,6 +3,7 @@ title: AOC  Day 1
 draft: false
 tags:
   - Advent_Of_Code
+description: Day 1 of Advent of code, using it to learn how to code and some code examples
 ---
 
 First day setting out how Advent of code is going to work.
